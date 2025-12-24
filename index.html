@@ -1,0 +1,134 @@
+<!-- Assignment 1 - HTML
+ Laundry Wallah / Laundry Mart
+
+Problem Statement: Laundry Wallah / Laundry Mart HTML Webpage 
+Laundry Wallah / Laundry Mart, a premier laundry service, is enhancing its online presence through a HTML webpage. The initial HTML code serves as a foundation for a user-friendly and visually appealing site. Web Page is about creating a seamless digital experience, showcasing services, pricing, and easy navigation.
+
+Task: 
+Header Section:
+Display a welcoming heading "Welcome to Laundry Wallah / Laundry Mart."
+
+
+About Section:
+Provide a brief paragraph (5-8 lines) introducing Laundry Wallah / Laundry Mart. 
+
+Image Section:
+Insert an image of a laundry. You can use any image from the Internet.
+
+
+Services Section:
+Include a heading "Our Services."
+Use an unordered or ordered list to enlist the laundry services offered, such as Washing and Drying, Ironing and Folding, Dry Cleaning, Stain Removal, Express Services, Special Garment Care, and more.
+
+
+Price List Section:
+Include a heading "Price List."
+Create a table with a border where each row consists of a service and its corresponding price. Include at least two services and their prices, for example, Washing and Drying (Rs 10.00) and Ironing and Folding (Rs5.00).
+
+
+Book Now Section:
+Display a heading "Book Now."
+Include input fields for the user's name, email, and phone, each marked as required.
+Add a submit button.
+
+
+Footer Section:
+Include a footer with a contact information paragraph: "Contact us at: info@laundrymart.com."
+
+ -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Laundry Wallah / Laundry Mart</title>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Laundry Wallah / Laundry Mart</h1>
+    </header>
+
+    <section>
+        <h2>About Us</h2>
+        <p>
+            Laundry Wallah / Laundry Mart is a trusted and professional laundry service
+            dedicated to providing high-quality garment care. We use modern equipment
+            and eco-friendly detergents to ensure the best results for your clothes.
+            Our experienced staff handles every item with care, from daily wear to
+            delicate fabrics. With affordable pricing and quick turnaround time,
+            we aim to make laundry stress-free for our customers. Customer satisfaction
+            is our top priority.
+        </p>
+    </section>
+
+    <section>
+        <h2>Our Laundry Facility</h2>
+        <img 
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkBykGvSG9ElWWKrpKXRzR3tdwjMTbhV4rRg&s" 
+            alt="Laundry Image" 
+            width="400"
+        >
+    </section>
+
+    <section>
+        <h2>Our Services</h2>
+        <ul>
+            <li>Washing and Drying</li>
+            <li>Ironing and Folding</li>
+            <li>Dry Cleaning</li>
+            <li>Stain Removal</li>
+            <li>Express Services</li>
+            <li>Special Garment Care</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Price List</h2>
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Service</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Washing and Drying</td>
+                <td>Rs 10.00</td>
+            </tr>
+            <tr>
+                <td>Ironing and Folding</td>
+                <td>Rs 5.00</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Book Now</h2>
+        <form>
+            <label>
+                Name:
+                <input type="text" name="name" required>
+            </label>
+            <br><br>
+
+            <label>
+                Email:
+                <input type="email" name="email" required>
+            </label>
+            <br><br>
+
+            <label>
+                Phone:
+                <input type="tel" name="phone" required>
+            </label>
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Contact us at: info@laundrymart.com</p>
+    </footer>
+
+</body>
+</html>
